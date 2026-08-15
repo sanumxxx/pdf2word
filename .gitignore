@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.docx
+*.md
+!README.md
+!LICENSE
+!samples/README.md
+Screenshot*.png
+samples/book-of-proof.pdf
+~$*
+.idea/
+.vscode/
